@@ -1,2 +1,2 @@
-# first-project
+# first_project
 Яндекс Практикум кормит
